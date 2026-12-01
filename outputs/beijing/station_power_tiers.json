@@ -1,0 +1,7 @@
+[
+  {"power_tier":"Super Hub (1000+ kW)","station_count":1032,"total_sessions":4869723,"total_elec_kwh":1.4008118261E8,"avg_station_power_kw":2582.3,"avg_sessions_per_station":4718.7},
+  {"power_tier":"High-Capacity (500-1000 kW)","station_count":912,"total_sessions":1782025,"total_elec_kwh":4.866559899E7,"avg_station_power_kw":712.0,"avg_sessions_per_station":1954.0},
+  {"power_tier":"Large (200-500 kW)","station_count":1720,"total_sessions":1205821,"total_elec_kwh":3.195758481E7,"avg_station_power_kw":347.5,"avg_sessions_per_station":701.1},
+  {"power_tier":"Medium (50-200 kW)","station_count":2664,"total_sessions":502613,"total_elec_kwh":1.190763551E7,"avg_station_power_kw":105.5,"avg_sessions_per_station":188.7},
+  {"power_tier":"Small (<50 kW)","station_count":2225,"total_sessions":149122,"total_elec_kwh":3332461.72,"avg_station_power_kw":29.5,"avg_sessions_per_station":67.0}
+]

@@ -1,0 +1,22 @@
+[
+  {"operator":"ChargeZone","station_count":8019,"share_pct":28.09,"states_present":34,"fast_dc_count":617,"avg_power_kw":50.1},
+  {"operator":"Ather","station_count":3041,"share_pct":10.65,"states_present":27,"fast_dc_count":3,"avg_power_kw":23.0},
+  {"operator":"Statiq","station_count":2405,"share_pct":8.42,"states_present":30,"fast_dc_count":263,"avg_power_kw":48.6},
+  {"operator":"Tata Power","station_count":2381,"share_pct":8.34,"states_present":30,"fast_dc_count":1394,"avg_power_kw":26.9},
+  {"operator":"HPCL eCharge","station_count":2197,"share_pct":7.7,"states_present":27,"fast_dc_count":2132,"avg_power_kw":31.4},
+  {"operator":"Bolt.Earth","station_count":2069,"share_pct":7.25,"states_present":23,"fast_dc_count":30,"avg_power_kw":4.0},
+  {"operator":"eDrive BPCL","station_count":1231,"share_pct":4.31,"states_present":25,"fast_dc_count":1218,"avg_power_kw":39.2},
+  {"operator":"Jio-bp Pulse Charge","station_count":1024,"share_pct":3.59,"states_present":26,"fast_dc_count":722,"avg_power_kw":52.4},
+  {"operator":"EFi","station_count":570,"share_pct":2.0,"states_present":28,"fast_dc_count":2,"avg_power_kw":12.0},
+  {"operator":"Zeon Charging","station_count":474,"share_pct":1.66,"states_present":13,"fast_dc_count":365,"avg_power_kw":56.1},
+  {"operator":"Adani Total Energies Limited","station_count":461,"share_pct":1.61,"states_present":24,"fast_dc_count":287,"avg_power_kw":35.4},
+  {"operator":"Adani Total","station_count":403,"share_pct":1.41,"states_present":24,"fast_dc_count":0,"avg_power_kw":3.3},
+  {"operator":"Ecoplug","station_count":396,"share_pct":1.39,"states_present":18,"fast_dc_count":157,"avg_power_kw":34.8},
+  {"operator":"ChargeMod (IN)","station_count":266,"share_pct":0.93,"states_present":3,"fast_dc_count":262,"avg_power_kw":41.7},
+  {"operator":"BESCOM","station_count":189,"share_pct":0.66,"states_present":1,"fast_dc_count":1,"avg_power_kw":3.7},
+  {"operator":"GO EC (IN)","station_count":180,"share_pct":0.63,"states_present":2,"fast_dc_count":171,"avg_power_kw":49.2},
+  {"operator":"Glida","station_count":170,"share_pct":0.6,"states_present":17,"fast_dc_count":112,"avg_power_kw":44.4},
+  {"operator":"Ionage","station_count":151,"share_pct":0.53,"states_present":20,"fast_dc_count":0,"avg_power_kw":6.8},
+  {"operator":"Yocharge","station_count":110,"share_pct":0.39,"states_present":15,"fast_dc_count":73,"avg_power_kw":45.0},
+  {"operator":"Xobolt","station_count":108,"share_pct":0.38,"states_present":7,"fast_dc_count":93,"avg_power_kw":73.9}
+]

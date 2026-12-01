@@ -1,0 +1,36 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+.metals/
+.DS_Store
+Thumbs.db
+
+# Large datasets: retained locally, downloaded separately if pipeline is rerun
+data/raw/31952289.zip
+data/raw/beijing_2025/*.parquet
+data/processed/beijing_2025/*.parquet
+
+# Optional ACN data (not required by the main dashboard)
+data/raw/acn*/
+data/raw/acn*
+data/raw/caltech_api_sessions_partial.json
+
+# Generated build files
+target/
+tsbuildinfo
+*.tsbuildinfo
+
+# Local editor settings
+.vscode/

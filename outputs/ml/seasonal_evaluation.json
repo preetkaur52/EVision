@@ -1,0 +1,4 @@
+[
+  {"segment":"January 2025 Test Week (Jan 25-31)","month_tag":"2025-01","rmse":946.38,"mae":574.13,"r2":0.8803,"mape_pct":58.28},
+  {"segment":"July 2025 Test Week (Jul 25-31)","month_tag":"2025-07","rmse":1167.8,"mae":760.78,"r2":0.8607,"mape_pct":11.66}
+]

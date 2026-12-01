@@ -1,0 +1,5 @@
+[
+  {"equipment_type":"DC Fast","session_count":7802501,"share_pct":91.69,"total_elec_kwh":2.193679658E8,"avg_kwh_per_session":28.12,"avg_duration_min":42.36,"avg_power_kw":227.35,"total_revenue_cny":2.4519069815E8},
+  {"equipment_type":"AC Slow","session_count":705630,"share_pct":8.29,"total_elec_kwh":1.65427574E7,"avg_kwh_per_session":23.44,"avg_duration_min":261.72,"avg_power_kw":9.38,"total_revenue_cny":2.019812841E7},
+  {"equipment_type":"Unknown","session_count":1173,"share_pct":0.01,"total_elec_kwh":33739.89,"avg_kwh_per_session":28.76,"avg_duration_min":61.54,"total_revenue_cny":36065.33}
+]

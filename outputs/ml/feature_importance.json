@@ -1,0 +1,11 @@
+[
+  {"feature_key":"lag_24h","feature_label":"Same Hour Yesterday (t-24h)","rf_importance_pct":46.3,"gbt_importance_pct":77.54,"lr_coefficient":0.8021},
+  {"feature_key":"lag_1h","feature_label":"Previous Hour Demand (t-1h)","rf_importance_pct":23.55,"gbt_importance_pct":7.27,"lr_coefficient":0.2392},
+  {"feature_key":"rolling_3h_avg","feature_label":"Rolling 3-Hour Avg (t-1..t-3)","rf_importance_pct":9.39,"gbt_importance_pct":3.59,"lr_coefficient":-0.0534},
+  {"feature_key":"is_july","feature_label":"Summer Season (July)","rf_importance_pct":8.16,"gbt_importance_pct":0.85,"lr_coefficient":-60.6564},
+  {"feature_key":"hour_d","feature_label":"Hour of Day (0-23)","rf_importance_pct":5.07,"gbt_importance_pct":2.66,"lr_coefficient":49.4774},
+  {"feature_key":"hour_sin","feature_label":"Cyclical Hour (sin)","rf_importance_pct":4.05,"gbt_importance_pct":1.69,"lr_coefficient":320.3154},
+  {"feature_key":"hour_cos","feature_label":"Cyclical Hour (cos)","rf_importance_pct":2.91,"gbt_importance_pct":2.61,"lr_coefficient":-84.2606},
+  {"feature_key":"day_of_week_d","feature_label":"Day of Week (1-7)","rf_importance_pct":0.32,"gbt_importance_pct":2.6,"lr_coefficient":-9.3616},
+  {"feature_key":"is_weekend_d","feature_label":"Weekend Indicator","rf_importance_pct":0.25,"gbt_importance_pct":1.18,"lr_coefficient":-584.2383}
+]

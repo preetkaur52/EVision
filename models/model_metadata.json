@@ -1,0 +1,14 @@
+{
+  "spark_version": "4.3.0",
+  "scala_version": "2.13.18",
+  "dataset": "Beijing 2025 (orders_2025-01_public.parquet + orders_2025-07_public.parquet)",
+  "train_hours": 1104,
+  "test_hours": 336,
+  "split_strategy": "Chronological within each month (Train: Days 2-24, Test: Days 25-31)",
+  "best_model": "Random Forest Regressor",
+  "best_model_col": "rf_pred",
+  "linear_regression": {
+    "intercept": -220.14446432267238,
+    "coefficients": { "hour_d": 49.4773839344577, "hour_sin": 320.31544666830985, "hour_cos": -84.26060528747182, "day_of_week_d": -9.361561666494135, "is_weekend_d": -584.2383287763506, "is_july": -60.6564057563619, "lag_1h": 0.23923673145438656, "lag_24h": 0.8020619187336526, "rolling_3h_avg": -0.05339711118182457 }
+  }
+}

@@ -1,0 +1,5 @@
+[
+  {"model_name":"Linear Regression","description":"Baseline linear model with cyclical time and lag features","rmse":1328.37,"mae":839.57,"r2":0.8801,"mape_pct":55.42,"is_best":false,"train_hours":1104,"test_hours":336},
+  {"model_name":"Random Forest Regressor","description":"80-tree ensemble (maxDepth=8)","rmse":1062.87,"mae":667.46,"r2":0.9232,"mape_pct":34.97,"is_best":true,"train_hours":1104,"test_hours":336},
+  {"model_name":"Gradient-Boosted Trees (GBT)","description":"60-iteration boosted trees (maxDepth=5)","rmse":1281.5,"mae":766.98,"r2":0.8884,"mape_pct":37.07,"is_best":false,"train_hours":1104,"test_hours":336}
+]
