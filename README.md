@@ -1,3 +1,11 @@
+##  Live Project Links
+
+- **Frontend (Live Website):** https://e-vision-lyart.vercel.app/
+- **Backend (FastAPI API Documentation):** https://evision-backend-1v0j.onrender.com/docs
+
+---
+
+
 # EVision — EV Charging Demand Prediction & Location Recommendation System
 
 EVision is a full-stack big-data analytics and machine learning web application built with **Apache Spark 4.3.0 (Scala 2.13.18)**, **Spark MLlib**, **Python FastAPI**, and **React + TypeScript + Tailwind CSS + Recharts + React Leaflet**.
